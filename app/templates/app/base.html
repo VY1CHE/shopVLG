@@ -1,0 +1,50 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="csrf-token" content="{{ csrf_token }}">
+    <title>{% block title %}Мой Магазин{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'app/style/base.css' %}"> 
+
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            {% comment %} <div class="logo">
+                <a href="{% url 'index' %}">
+                    <img src="app/images/" alt="Логотип"> 
+                </a>
+            </div> {% endcomment %}
+            <nav>
+                <ul>
+                    <li><a href="{% url 'index' %}">Главная</a></li>
+                    <li><a href="{% url 'information' %}">Информация</a></li>
+                    <li><a href="{% url 'contact' %}">Контакты</a></li>
+                    <li><a href="{% url 'text' %}">Отчет</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            {% block content %}
+                <p>Основное содержимое страницы.</p>
+            {% endblock content %}
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Мой Магазин. Все права защищены.</p>
+            <p>Разработано с использованием Django.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

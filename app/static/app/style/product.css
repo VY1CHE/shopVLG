@@ -1,0 +1,42 @@
+.product-detail {
+    background-color: var(--white-bg);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    border: 1px solid var(--border-color);
+}
+
+.product-detail h1 {
+    font-size: 3em;
+    color: var(--primary-color); 
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.product-detail p {
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    text-align: justify;
+    color: var(--text-color);
+}
+
+/* Цена */
+.product-detail p strong {
+    color: var(--accent-color);
+    font-size: 1.4em;
+}
+
+main .container p {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 1.1em;
+}
+
+main .container p a {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+main .container p a:hover {
+    color: var(--accent-color);
+}

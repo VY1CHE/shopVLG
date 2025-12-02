@@ -1,0 +1,30 @@
+{% extends 'app/base.html' %}
+{% load static %}
+
+{% block title %}{{ product.brand.brandName }} {{ product.name }} - Мой Магазин{% endblock %}
+
+{% block content %}
+    <h1>{{ product.brand.brandName }} {{ product.name }}</h1>
+    
+    <section class="product-detail">
+        <p>
+            {% if product.category %}
+                {{ product.category.name }}
+            {% else %}
+                Категория не указана
+            {% endif %}
+            | {{ product.year }} | 
+            Размер: {{ product.size }} | 
+            Цвет: {{ product.color }}
+        </p>
+        <p><strong>Цена: {{ product.price }} руб.</strong></p>
+    
+    </section>
+
+    <p><a href="{% url 'index' %}">Вернуться к списку товаров</a></p>
+
+{% endblock %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'app/style/product.css' %}">
+{% endblock %}

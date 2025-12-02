@@ -1,0 +1,54 @@
+main .container h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--primary-color); 
+}
+
+main .container section {
+    background-color: var(--white-bg);
+    padding: 35px;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+main .container section p {
+    margin-bottom: 20px;
+    font-size: 1.1em;
+    text-align: justify;
+    color: var(--text-color);
+}
+main .container section div {
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px dashed var(--border-color);
+}
+
+main .container section div:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+main .container section h2 {
+    color: var(--accent-color);
+    margin-bottom: 10px;
+    font-size: 1.8em;
+}
+
+main .container section p a {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+main .container section p a:hover {
+    color: var(--accent-color);
+}
+
+#map {
+    width: 100%;
+    height: 400px;
+    background-color: var(--dark-border-color);
+    border-radius: 8px;
+    margin-top: 20px;
+}

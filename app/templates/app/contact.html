@@ -1,0 +1,36 @@
+{% extends 'app/base.html' %}
+{% load static %}
+
+{% block title %}Контакты - Мой Магазин{% endblock %}
+
+{% block content %}
+    <h1>Свяжитесь с нами</h1>
+    
+    <section>
+        <p>Мы всегда рады услышать от вас! Свяжитесь с нами любым удобным для вас способом.</p>
+        
+        <div>
+            <h2>Адрес</h2>
+            <p>
+                123456, Россия, г. Москва,<br>
+                ул. Примерная, д. 1, оф. 10
+            </p>
+        </div>
+        
+        <div>
+            <h2>Телефон</h2>
+            <p>+7 (123) 456-78-90</p>
+        </div>
+        
+        <div>
+            <h2>Email</h2>
+            <p><a href="mailto:info@my-shop.com">info@my-shop.com</a></p>
+        </div>        
+    </section>
+
+{% endblock %}
+
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'app/style/contact.css' %}">
+{% endblock %}

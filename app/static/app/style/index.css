@@ -1,0 +1,67 @@
+main .container h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--primary-color);
+}
+
+.products-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px; 
+    margin-top: 30px;
+}
+
+.product-item {
+    background-color: var(--white-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.product-item:hover {
+    transform: translateY(-8px); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.product-item h3 {
+    margin-bottom: 15px;
+    font-size: 1.5em;
+}
+
+.product-item h3 a {
+    color: var(--black-text); 
+}
+
+.product-item h3 a:hover {
+    color: var(--primary-color); 
+}
+
+.product-item p {
+    margin-bottom: 10px;
+    font-size: 1.05em;
+    line-height: 1.5;
+    color: var(--text-color);
+}
+
+.product-item p strong {
+    color: var(--primary-color); 
+    font-size: 1.2em;
+}
+
+.product-item p strong:hover {
+    color: var(--accent-color); 
+}
+
+.product-item p:has(strong:contains('со скидкой')){
+    color: var(--primary-color); 
+    font-weight: bold;
+}
+
+.product-item p:has(strong:contains('со скидкой')) strong {
+    color: var(--accent-color); 
+}
